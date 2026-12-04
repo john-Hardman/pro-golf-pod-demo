@@ -186,9 +186,13 @@ for (const button of steps) {
 }
 backButton.addEventListener('click',() => changeStep(activeStep - 1));
 form.querySelector('[data-download-plan]').addEventListener('click',() => {
-  const lines = ['PRO GOLF POD | PROJECT PLAN','',...currentSummary.map(([name,detail]) => `${name}: ${detail}`),'','Initial brief. Final layout, equipment and site requirements follow project review.'];
-  downloadBrief(lines.join('\n'),'Pro-Golf-Pod-project-plan.txt');
-  status.textContent = 'Your project plan is ready to share.';
+  downloadBrief({
+    title:'Project plan',
+    details:[...currentSummary,['Space assessment',previewFit.textContent]],
+    image:previewImage.getAttribute('src'),
+    imageLabel:field('format').value === 'indoor' ? 'Eight-bay layout' : '',
+    followUp:'Confirm the finished space, simulator equipment, site access and services with the project team.'
+  },'Pro-Golf-Pod-Project-Plan.pdf',status);
 });
 workspace.querySelector('[data-save-plan]').addEventListener('click',() => {
   try {

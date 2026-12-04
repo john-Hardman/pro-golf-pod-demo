@@ -4,7 +4,7 @@ const answers = new Map([
   ['sizes', {text:'The X is 6.0 × 3.6 m, XL is 7.0 × 3.9 m and XXL is 8.0 × 4.9 m externally. Bespoke footprints are available subject to design and delivery checks.',href:'specifications.html#dimensions',link:'Compare dimensions'}],
   ['fit-out', {text:'Compare shell-only, fully fitted and self-service quote scopes. Agree equipment, impact protection, flooring, services, commissioning and support in your proposal.',href:'specifications.html#included',link:'See what’s included'}],
   ['engineering', {text:'The project review checks supports, delivery, services, planning and building control for the site. The technical pack sets out structural details and the calculated U-values for agreed assemblies.',href:'engineering.html',link:'Review the engineering'}],
-  ['funding', {text:'Discuss direct purchase, external funding or an operator partnership. Use the venue calculator to test different booking, price and cost assumptions.',href:'partnerships.html#funding-routes',link:'Explore funding routes'}],
+  ['funding', {text:'Discuss direct purchase, external funding or an operator partnership.',href:'partnerships.html#funding-routes',link:'Explore funding routes'}],
   ['demo', {text:'Try the simulator at Unit 1, South Bradford Trading Estate, Brighouse Road, Low Moor, Bradford, BD12 0QA. Request a visit and the team will confirm an appointment.',href:'#book',link:'Request a Bradford demo'}]
 ]);
 

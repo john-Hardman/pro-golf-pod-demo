@@ -4,6 +4,12 @@ import {operatorRoutes, operatorOptions} from './operator-options.js';
 const form = document.querySelector('#operator-brief-form');
 const enquiry = form.querySelector('[data-operator-enquiry]');
 const status = document.querySelector('#operator-brief-status');
+const routeImages = {
+  single:'hero.webp',
+  indoor:'eight-bay-render.webp',
+  rollout:'outdoor-range.webp',
+  host:'golf-club-concept.webp'
+};
 
 function updateEnquiry() {
   const data = new FormData(form);
@@ -19,27 +25,16 @@ form.addEventListener('change', updateEnquiry);
 form.addEventListener('submit', event => {
   event.preventDefault();
   const {route, options} = updateEnquiry();
-  const brief = [
-    'PRO GOLF POD | OPERATOR BRIEF',
-    '',
-    `Project format: ${operatorRoutes.get(route)}`,
-    '',
-    'Operating options to discuss',
-    ...(options.length ? options.map(key => `- ${operatorOptions.get(key)}`) : ['- To be agreed']),
-    '',
-    'Details to bring',
-    '- Venue location, proposed use, site measurements and photos',
-    '- Delivery access plus available electrical and data connections',
-    '- Opening hours, proposed bay pricing and expected paid hours',
-    '- Project costs, recurring costs and funding route to discuss',
-    '- Responsibilities for permission, access, cleaning, maintenance and support',
-    '',
-    'Contact: helpdesk@profacilities.co.uk',
-    'Site review: https://john-hardman.github.io/pro-golf-pod-demo/venue-checklist.html',
-    'Commercial model: https://john-hardman.github.io/pro-golf-pod-demo/venue-planner.html'
-  ].join('\n');
-  downloadBrief(brief, 'Pro-Golf-Pod-operator-brief.txt');
-  status.textContent = 'Your operator brief is ready to share.';
+  downloadBrief({
+    title:'Operator brief',
+    details:[
+      ['Project format',operatorRoutes.get(route)],
+      ['Operating options',options.map(key => operatorOptions.get(key)).join('\n') || 'To be agreed']
+    ],
+    image:routeImages[route] || 'hero.webp',
+    imageLabel:route === 'indoor' ? 'Eight-bay layout' : '',
+    followUp:'Bring the location, measurements and site photos, and outline delivery access, services, planned opening hours and funding. Agree who will look after access, cleaning, maintenance and support.'
+  },'Pro-Golf-Pod-Operator-Brief.pdf',status);
 });
 
 updateEnquiry();

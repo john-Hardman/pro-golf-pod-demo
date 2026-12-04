@@ -90,17 +90,11 @@ if (form) {
   form.addEventListener('submit', event => {
     if (form.hasAttribute('data-direct-enquiry')) return;
     event.preventDefault();
-    const entries = [...new FormData(form)].map(([label, value]) => `${label}: ${value.trim() || 'To be confirmed'}`);
-    const brief = [
-      'PRO GOLF POD | PROJECT BRIEF',
-      '',
-      ...entries,
-      '',
-      'Follow-up: agree the footprint, site access, available services and intended use.'
-    ].join('\n');
-
+    const entries = [...new FormData(form)].map(([label, value]) => [label, value.trim() || 'To be confirmed']);
+    const followUp = 'Bring the room or garden measurements, delivery access and photos to your site review.';
     const status = document.querySelector('#status');
     if (event.submitter?.value === 'email' && form.dataset.enquiry) {
+      const brief = ['PRO GOLF POD | PROJECT BRIEF', ...entries.map(entry => entry.join(': ')), followUp].join('\n');
       const query = `subject=${encodeURIComponent('Pro Golf Pod site review')}&body=${encodeURIComponent(brief)}`;
       const draft = document.createElement('a');
       draft.href = `mailto:${form.dataset.enquiry}?${query}`;
@@ -110,8 +104,12 @@ if (form) {
       return;
     }
 
-    downloadBrief(brief, form.dataset.filename || 'Pro-Golf-Pod-site-brief.txt');
-    status.textContent = 'Your project brief is ready to share.';
+    downloadBrief({
+      title:'Home golf brief',
+      details:entries,
+      image:format.value === 'Existing room or garage' ? 'simulator-interior.webp' : 'home-studio.webp',
+      followUp
+    },'Pro-Golf-Pod-Home-Golf-Brief.pdf',status);
   });
 }
 

@@ -117,7 +117,7 @@ select { appearance: none; padding-right: 2.3rem; background-image: url("data:im
 .range .tech-cards article, .range .sizes article { border-color: var(--paper-rule); background: #e9eee3; border-radius: 3px; }
 .range .section-head > p { color: #465046; }
 .range .eyebrow { color: var(--lime-ink); }
-.info-grid article, .credential-cards article, .calculator-grid form, .calc-result { border-radius: 3px; }
+.info-grid article, .credential-cards article { border-radius: 3px; }
 .credentials-hero h1 { font-size: clamp(2.5rem, 5vw, 4.85rem); }
 .credentials-hero .credentials-intro p:not(.eyebrow) { font-size: 1rem; }
 .credential-cards { gap: clamp(14px, 2vw, 26px); }
@@ -475,7 +475,7 @@ select { appearance: none; padding-right: 2.3rem; background-image: url("data:im
 .commercial-section .actions .btn { max-width:100%; white-space:normal; text-align:center; }
 .commercial-section .actions .textlink { margin-top:0; }
 .funding-cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
-.partnership-contact,.planning-guide,.business-planner { scroll-margin-block-start:6rem; }
+.partnership-contact,.planning-guide { scroll-margin-block-start:6rem; }
 .partnership-contact-grid { display:grid; align-items:start; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(1.3rem,5vw,4.5rem); }
 .partnership-contact h2 { margin-bottom:.7rem; }
 .partnership-contact form { display:block; padding:clamp(1rem,2.5vw,1.8rem); background:#fbfcf9; border:1px solid #c1cebf; }
@@ -488,10 +488,6 @@ select { appearance: none; padding-right: 2.3rem; background-image: url("data:im
 #partnership-status:not(:empty) { margin-top:.65rem; }
 #partnership-status a { color:#365421; text-decoration:underline; }
 .venue-sectors article a + a { margin-inline-start:1rem; }
-.calculator-context { border-left:2px solid var(--lime); padding:.2rem .85rem; margin-bottom:1rem; }
-.calculator-context h3 { font-size:1.02rem; margin-bottom:.3rem; }
-.calculator-context p { font-size:.9rem; color:#c4d4c9; }
-.calculator-context[hidden] { display:none; }
 @media(max-width:780px) {
   .commercial-cards,.funding-cards,.partnership-contact-grid { grid-template-columns:1fr; }
   .venue-sectors article a + a { margin-inline-start:0; }

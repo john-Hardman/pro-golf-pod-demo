@@ -75,11 +75,23 @@ form.addEventListener('submit',event=>{
   event.preventDefault();
   const entries = new FormData(form);
   if (event.submitter?.value === 'download') {
-    const brief = ['PRO GOLF POD | PROJECT BRIEF','',...Array.from(fields.values(),label=>{
-      const value = entries.get(label)?.trim();
-      return value && label+': '+value;
-    }).filter(Boolean),'','Follow-up: agree the footprint, delivery access, services and intended use.'];
-    downloadBrief(brief.join('\n'),'Pro-Golf-Pod-site-brief.txt');
+    const details = Array.from(fields.values(), label => [label, entries.get(label)?.trim()])
+      .filter(([, value]) => value);
+    const model = entries.get('Pod model');
+    const images = {
+      'Indoor multi-sim':'lounge.webp',
+      'Garden golf studio':'home-studio.webp',
+      'Existing room or garage':'simulator-interior.webp'
+    };
+    const image = ['X','XL','XXL'].includes(model)
+      ? 'pod-renders/pod-' + model.toLowerCase() + '-exterior.webp'
+      : images[entries.get('Format')] || 'hero.webp';
+    await downloadBrief({
+      title:'Project brief',
+      details,
+      image,
+      followUp:'Bring site measurements, access details, services and a short description of how you want to use the space.'
+    },'Pro-Golf-Pod-Project-Brief.pdf',status);
     return;
   }
   const isDemoVisit = topicInput.value === 'Bradford demo visit';

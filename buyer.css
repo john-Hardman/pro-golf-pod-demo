@@ -59,19 +59,6 @@
 #enquiry-record dt { font-weight: 750; }
 #enquiry-record dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 #enquiry-record li a { color: var(--lime-ink); text-decoration: underline; }
-.calculator-peak { border-block: 1px solid var(--rule); margin-block: .5rem; padding-block: .65rem; }
-.calculator-peak summary { cursor: pointer; font-weight: 750; color: var(--lime); }
-.calculator-peak .calc-help { margin-block: .55rem; }
-.scenario-summary { margin-top: 2.15rem; }
-.scenario-summary h3 { font-size: clamp(1.65rem, 3vw, 2.45rem); margin-bottom: .75rem; }
-.scenario-summary p { color: var(--muted); }
-.scenario-overflow { overflow-x: auto; margin-top: 1rem; }
-.scenario-table { width: 100%; min-width: 540px; border-collapse: collapse; }
-.scenario-table :is(th,td) { padding: .7rem .75rem; border-bottom: 1px solid var(--rule); text-align: right; }
-.scenario-table :is(th,td):first-child { text-align: left; }
-.scenario-table thead { background: #2c4131; }
-.scenario-table tbody tr:nth-child(2) { background: #243528; }
-#venue-report-status { min-height: 1.55em; margin-top: .55rem; }
 @media (max-width: 760px) {
   .spec-hero, .spec-cards, .spec-evidence, .inbox-grid { grid-template-columns: minmax(0, 1fr); }
 }

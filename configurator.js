@@ -158,16 +158,18 @@ choose('configuration-share').addEventListener('click',async()=>{
 });
 choose('configuration-download').addEventListener('click',()=>{
   const selected = models.get(state.model);
-  downloadBrief([
-    'PRO GOLF POD | CONFIGURATION','',
-    'Model: '+selected.name,
-    'External footprint: '+selected.length.toFixed(1)+' × '+selected.width.toFixed(1)+' m',
-    'Target clear width: '+selected.clear.toFixed(1)+' m',
-    'Cladding finish: '+finishes.get(state.finish).label,
-    'Intended use: '+podUses.get(state.podUse),'',
-    'We confirm fit, delivery and specification during your site review.'
-  ].join('\n'),'Pro-Golf-Pod-Configuration.txt');
-  status.textContent = 'Configuration brief downloaded.';
+  downloadBrief({
+    title:'Pod configuration',
+    details:[
+      ['Model',selected.name],
+      ['External footprint',selected.length.toFixed(1)+' × '+selected.width.toFixed(1)+' m'],
+      ['Target clear width',selected.clear.toFixed(1)+' m'],
+      ['Cladding finish',finishes.get(state.finish).label],
+      ['Intended use',podUses.get(state.podUse)]
+    ],
+    image:fallback.getAttribute('src'),
+    followUp:'Check the fit, delivery route and specification. Confirm the cladding finish with your project team.'
+  },'Pro-Golf-Pod-Configuration.pdf',status);
 });
 viewer.setAttribute('camera-orbit',defaultOrbits[state.view]);
 refresh();
