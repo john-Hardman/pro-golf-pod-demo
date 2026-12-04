@@ -5,9 +5,9 @@ const dateParts = Object.fromEntries(inUK.formatToParts(new Date()).map(part=>[p
 document.querySelector('#demo-date').min = dateParts.year+'-'+dateParts.month+'-'+dateParts.day;
 
 const views = new Map([
-  ['shell',{file:'pod-renders/pod-xl-exterior.webp',alt:'Exterior design concept of an XL golf pod',caption:'XL exterior design concept'}],
-  ['bay',{file:'simulator-interior.webp',alt:'Design concept showing the hitting mat and impact screen',caption:'Simulator bay design concept'}],
-  ['site',{file:'outdoor-range.webp',alt:'Design concept of golf pods at a retail park',caption:'Retail park design concept'}]
+  ['shell',{file:'pod-renders/pod-xl-exterior.webp',alt:'Exterior design concept of an XL golf pod',caption:'XL pod exterior'}],
+  ['bay',{file:'simulator-interior.webp',alt:'Design concept showing the hitting mat and impact screen',caption:'Hitting area and impact screen'}],
+  ['site',{file:'outdoor-range.webp',alt:'Design concept of golf pods at a retail park',caption:'Retail park layout'}]
 ]);
 const steps = [...document.querySelectorAll('[data-demo-step]')];
 const image = document.querySelector('#demo-walkthrough-image');

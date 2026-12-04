@@ -83,9 +83,9 @@ function update() {
   field('bays').disabled = outdoor;
 
   if (!outdoor) {
-    setPreview({name:'Indoor multi-sim', spec:bays ? `${bays} ${bays === 1 ? 'bay' : 'bays'}` : 'Bay count to confirm', src:'eight-bay-render.webp', alt:'Concept cutaway of an eight-bay indoor venue', caption:'Eight-bay example · Design concept', link:'multi-sim.html#eight-bay',linkText:'Explore the eight-bay arrangement',width:1560,height:1180});
+    setPreview({name:'Indoor multi-sim', spec:bays ? `${bays} ${bays === 1 ? 'bay' : 'bays'}` : 'Bay count to confirm', src:'eight-bay-render.webp', alt:'Concept cutaway of an eight-bay indoor venue', caption:'Eight-bay cutaway', link:'multi-sim.html#eight-bay',linkText:'Explore the eight-bay arrangement',width:1560,height:1180});
   } else if (model) {
-    setPreview({name:`Outdoor pod ${model.name}`, spec:`${model.length.toFixed(1)} × ${model.width.toFixed(1)} m`, src:`pod-renders/pod-${model.name.toLowerCase()}-exterior.webp`, alt:`${model.name} pod exterior concept`, caption:`Standard ${model.name} exterior · Design concept`, link:'outdoor-pods.html#pod-layouts', linkText:'Explore pod cutaways and floor plans',width:1060,height:740});
+    setPreview({name:`Outdoor pod ${model.name}`, spec:`${model.length.toFixed(1)} × ${model.width.toFixed(1)} m`, src:`pod-renders/pod-${model.name.toLowerCase()}-exterior.webp`, alt:`${model.name} pod exterior concept`, caption:`Standard ${model.name} exterior`, link:'outdoor-pods.html#pod-layouts', linkText:'Explore pod cutaways and floor plans',width:1060,height:740});
   } else {
     setPreview({name:'Bespoke outdoor pod',spec:'Size to agree',src:'hero.webp',alt:'Example Pro Golf Pod outdoor pod exterior',caption:'Example exterior · Bespoke design to be agreed',link:'bespoke-golf-simulator-pods.html',linkText:'Explore bespoke sizing',width:1672,height:941});
   }

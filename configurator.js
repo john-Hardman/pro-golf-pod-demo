@@ -165,7 +165,7 @@ choose('configuration-download').addEventListener('click',()=>{
     'Target clear width: '+selected.clear.toFixed(1)+' m',
     'Cladding finish: '+finishes.get(state.finish).label,
     'Intended use: '+podUses.get(state.podUse),'',
-    'Concept only. Final fit, delivery and specification are agreed at site review.'
+    'We confirm fit, delivery and specification during your site review.'
   ].join('\n'),'Pro-Golf-Pod-Configuration.txt');
   status.textContent = 'Configuration brief downloaded.';
 });

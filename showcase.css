@@ -53,7 +53,6 @@
 .flagship-copy > p:not(.eyebrow) { font-size: clamp(1rem, 1.65vw, 1.28rem); max-width: 31rem; color: #f0f4ed; }
 .flagship-copy .actions { margin-top: clamp(1.4rem, 3vw, 2.25rem); }
 .flagship-copy .outline { border-color: #d4dfd1b0; background: #11191169; }
-.flagship-caption { color: #e2eadf; font-size: .8125rem; justify-self: end; text-align: right; margin-top: .85rem; }
 
 .flagship .section-head { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
 .flagship .section-head h2 { font-size: clamp(2.85rem, 6.1vw, 5.75rem); font-weight: 735; }
@@ -201,7 +200,6 @@
   .flagship-hero::before { background: linear-gradient(0deg, #090e0af5 2%, #090e0ac7 36%, #090e0a67 63%, #090e0a0a 100%); }
   .flagship-inner { margin-block: 0; padding-block: 2.9rem 1.3rem; }
   .flagship-copy h1 { font-size: clamp(3.4rem, 12vw, 5.8rem); }
-  .flagship-caption { justify-self: start; text-align: left; }
   .flagship-copy .eyebrow { margin-bottom: .95rem; }
   .flagship .section-head, .format-panel, .bay-showcase { grid-template-columns: 1fr; }
   .format-panel figure { min-height: 0; aspect-ratio: 1.54; }

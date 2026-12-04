@@ -354,7 +354,6 @@ select { appearance: none; padding-right: 2.3rem; background-image: url("data:im
 .page-trail a:hover { color: var(--lime); }
 .experience-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2.5vw, 34px); }
 .experience-media img { aspect-ratio: 1.5; height: auto; border-radius: 3px; }
-.experience-media figcaption { color: #465046; }
 
 @media (max-width: 650px) {
   .bespoke-callout, .experience-media { grid-template-columns: 1fr; }
@@ -674,6 +673,7 @@ select { appearance: none; padding-right: 2.3rem; background-image: url("data:im
 .course-gallery figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; margin-top: .6rem; }
 .course-gallery figcaption strong { font-size: 1.03rem; color: var(--ink); }
 
+#software-on-devices .section-head { grid-template-columns: minmax(0, 1fr); }
 .software-device-gallery {
   display: grid;
   grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
