@@ -663,3 +663,13 @@ select { appearance: none; padding-right: 2.3rem; background-image: url("data:im
 @media (max-width: 740px) {
   .project-guide-cards { grid-template-columns: minmax(0,1fr); }
 }
+
+.course-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr));
+  gap: clamp(1rem,2.7vw,2rem);
+}
+.course-gallery figure { min-width: 0; margin: 0; }
+.course-gallery img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.course-gallery figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; margin-top: .6rem; }
+.course-gallery figcaption strong { font-size: 1.03rem; color: var(--ink); }
