@@ -615,3 +615,20 @@ select { appearance: none; padding-right: 2.3rem; background-image: url("data:im
 @media(max-width:760px) {
   .golf-stat-grid, .golf-evidence-grid, .golf-shot-example { grid-template-columns:1fr; }
 }
+
+.brochure-feature {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  align-items: center;
+  gap: clamp(1.5rem,5vw,4.5rem);
+}
+.brochure-feature figure { margin: 0; }
+.brochure-feature img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.brochure-feature figcaption { margin-top: .65rem; font-size: .9rem; }
+.brochure-feature p, .brochure-feature ul { margin-block: 1rem; }
+.brochure-feature ul { padding-inline-start: 1.2rem; }
+.brochure-feature li + li { margin-top: .65rem; }
+
+@media (max-width: 740px) {
+  .brochure-feature { grid-template-columns: minmax(0,1fr); }
+}
