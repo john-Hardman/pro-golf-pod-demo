@@ -673,3 +673,23 @@ select { appearance: none; padding-right: 2.3rem; background-image: url("data:im
 .course-gallery img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .course-gallery figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; margin-top: .6rem; }
 .course-gallery figcaption strong { font-size: 1.03rem; color: var(--ink); }
+
+.software-device-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+.software-device-gallery figure { min-width: 0; margin: 0; }
+.software-device-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.software-device-gallery figcaption { margin-top: .9rem; }
+.software-device-gallery figcaption h3 { color: var(--ink); font-size: 1.15rem; }
+.software-device-gallery figcaption p { margin-block: .3rem 0; max-width: 42ch; }
+
+@media (max-width: 620px) {
+  .software-device-gallery { grid-template-columns: minmax(0, 1fr); }
+}
