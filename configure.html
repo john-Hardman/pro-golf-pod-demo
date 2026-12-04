@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta name="robots" content="noindex,nofollow">
+  <style>.preview-notice{margin:0;padding:.5rem 1rem;background:#cbf75a;color:#152119;text-align:center;font:700 .86rem/1.35 system-ui,sans-serif}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131815">
+  <title>3D Golf Pod Configurator | Pro Golf Pod</title>
+  <meta name="description" content="Explore X, XL and XXL golf simulator pods in interactive 3D. Compare finishes, see the cutaway and save or share a project brief.">
+  <link rel="canonical" href="https://john-hardman.github.io/pro-golf-pod-demo/configure.html">
+  <meta property="og:title" content="3D Golf Pod Configurator | Pro Golf Pod">
+  <meta property="og:description" content="Explore the sizes, finishes and interior layouts of the Pro Golf Pod range.">
+  <meta property="og:image" content="https://john-hardman.github.io/pro-golf-pod-demo/pod-renders/pod-xl-exterior.webp">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="podhouse.css"><link rel="stylesheet" href="cinema.css"><link rel="stylesheet" href="demo.css">
+  <script type="module" src="site.js"></script>
+  <script type="module" src="configurator.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="preview-notice">Website demonstration · Use sample details when trying the forms.</p>
+  <header class="top"><div class="frame nav">
+    <a class="wordmark" href="index.html" aria-label="Pro Golf Pod home"><img src="pro-golf-pod-logo.webp" alt="Pro Golf Pod. Book. Play. Improve." width="1200" height="219"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
+    <nav id="main-nav" aria-label="Main navigation"><a href="outdoor-pods.html">Outdoor pods</a><a href="multi-sim.html">Indoor multi-sim</a><a href="venues.html">Venues</a><a href="engineering.html">Engineering</a><a href="home-golf.html">Home Golf</a><a href="competitions-and-games.html">Competitions</a><a href="demo.html">Demo</a></nav>
+    <a class="btn navbtn" href="plan-your-podhouse.html" aria-label="Plan your project"><span class="navbtn-full">Plan your project</span><span class="navbtn-short" aria-hidden="true">Plan</span></a>
+  </div></header>
+  <main id="main">
+    <section class="configuration">
+      <div class="frame section">
+        <div class="configuration-heading"><p class="eyebrow">3D pod configurator</p><h1>Explore your pod.</h1><p>Compare the three standard sizes, try a finish and look inside. Save the configuration to discuss the fit-out with your project team.</p></div>
+        <div class="configuration-grid">
+          <figure class="configuration-view">
+            <!-- Studio Small 08 by Poly Haven. CC0. https://polyhaven.com/a/studio_small_08 -->
+            <model-viewer id="pod-viewer" src="models/xl.glb" poster="pod-renders/pod-xl-exterior.webp"
+              alt="Interactive 3D concept of a Pro Golf Pod simulator" camera-controls touch-action="pan-y"
+              camera-orbit="19deg 78deg auto" max-camera-orbit="auto 89deg auto"
+              field-of-view="31deg" min-field-of-view="19deg" max-field-of-view="50deg"
+              environment-image="models/studio-small-08.hdr" tone-mapping="neutral"
+              shadow-intensity="1" shadow-softness="0.65" exposure="1.05" ar ar-modes="webxr quick-look" ar-scale="fixed" ar-placement="floor">
+              <button class="btn" slot="ar-button" id="pod-ar" type="button">View in your space</button>
+            </model-viewer>
+            <img id="model-fallback" src="pod-renders/pod-xl-exterior.webp" alt="XL Pro Golf Pod exterior design concept" width="1060" height="740" hidden>
+            <figcaption class="model-tools">
+              <div class="model-help" id="model-caption">
+                <p><strong>Rotate</strong> Drag or use the arrow keys</p>
+                <p><strong>Zoom</strong> Pinch or scroll</p>
+              </div>
+              <div class="configuration-actions">
+                <button class="btn" id="configuration-cutaway" type="button" aria-pressed="false" aria-controls="configuration-inside">Show cutaway</button>
+                <button class="btn outline" id="configuration-reset-view" type="button">Reset view</button>
+              </div>
+              <p class="model-view-explanation" id="configuration-inside" hidden>See the impact screen, hitting mat and seating.</p>
+              <p class="model-view-explanation" id="model-static-note" hidden>Static design view. Your selected finish is saved with your configuration.</p>
+            </figcaption>
+          </figure>
+          <div class="configuration-controls">
+            <fieldset><legend>Outdoor model</legend>
+              <div class="model-choices">
+                <label><input type="radio" name="configuration-model" value="X"><span>X</span></label>
+                <label><input type="radio" name="configuration-model" value="XL" checked><span>XL</span></label>
+                <label><input type="radio" name="configuration-model" value="XXL"><span>XXL</span></label>
+              </div>
+            </fieldset>
+            <dl class="configuration-measures">
+              <div><dt>External footprint</dt><dd id="configuration-size">7.0 × 3.9 m</dd></div>
+              <div><dt>Target clear width</dt><dd id="configuration-clear">3.5 m</dd></div>
+            </dl>
+            <fieldset class="configuration-finishes"><legend>Cladding finish</legend>
+              <div class="finish-choices">
+                <label><input type="radio" name="configuration-finish" value="charcoal" checked><span class="finish-chip charcoal"></span>Charcoal</label>
+                <label><input type="radio" name="configuration-finish" value="slate"><span class="finish-chip slate"></span>Slate</label>
+                <label><input type="radio" name="configuration-finish" value="olive"><span class="finish-chip olive"></span>Olive</label>
+              </div>
+            </fieldset>
+            <p class="configuration-note">Concept geometry. External length and width follow the model range. Height, colours and internal positions are illustrative. On compatible phones, “View in your space” shows the closed pod at its modelled footprint.</p>
+            <a class="textlink" href="specifications.html#dimensions">See the full specification</a>
+          </div>
+        </div>
+        <noscript><p><a class="textlink" href="outdoor-pods.html#pod-layouts">View the pod layouts and dimensions</a></p></noscript>
+      </div>
+    </section>
+
+    <section class="paper" id="project">
+      <div class="frame section project-workspace">
+        <div><h2>Your project.</h2><p>Save your choices on this device or share a link to this configuration. Add photographs and plans when you send the enquiry.</p><a class="textlink" href="venue-planner.html#venue-calculator">Model your venue’s weekly takings</a></div>
+        <div class="workspace-controls">
+          <label for="configuration-use">How will you use the pod?</label>
+          <select id="configuration-use"><option value="practice">Private practice</option><option value="venue">Commercial venue</option><option value="coaching">Coaching and fitting</option><option value="events">Groups and leagues</option></select>
+          <div class="actions"><button class="btn outline" id="configuration-save" type="button">Save project</button><button class="btn outline" id="configuration-share" type="button">Copy share link</button><button class="btn outline" id="configuration-download" type="button">Download brief</button></div>
+          <label for="configuration-link" id="configuration-link-label" hidden>Shareable configuration link</label>
+          <input id="configuration-link" type="url" readonly hidden>
+          <p id="configuration-status" role="status"></p>
+          <div class="actions"><a class="btn" id="configuration-enquiry" href="index.html?format=outdoor&amp;model=xl#brief">Send this configuration and photos</a><a class="textlink" href="demo.html#book">Try the demo pod</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <section class="site-credentials" id="accreditations" aria-labelledby="site-credentials-title">
+      <div class="frame">
+        <div class="credentials-heading"><h2 id="site-credentials-title">Certifications and accreditations</h2><a class="textlink" href="credentials.html">View credentials</a></div>
+        <ul>
+          <li><img src="credentials/iso-9001.png" alt="ISO 9001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/iso-14001.png" alt="ISO 14001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/iso-27001.png" alt="ISO 27001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/iso-45001.png" alt="ISO 45001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/safecontractor.png" alt="SafeContractor approval" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/vantify.png" alt="Vantify accreditation" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/bsi.jpg" alt="BSI membership" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+    </section>
+<footer>
+    <div class="frame foot-main">
+      <div><a class="wordmark" href="index.html" aria-label="Pro Golf Pod home"><img src="pro-golf-pod-logo.webp" alt="Pro Golf Pod. Book. Play. Improve." width="1200" height="219"></a></div>
+      <nav class="foot-links" aria-label="Footer navigation"><a href="outdoor-pods.html">Outdoor pods</a><a href="bespoke-golf-simulator-pods.html">Bespoke sizes</a><a href="specifications.html">Specifications</a><a href="multi-sim.html">Indoor multi-sim</a><a href="venues.html">Venues</a><a href="engineering.html">Engineering</a><a href="home-golf.html">Home Golf</a><a href="simulator-experience.html">Simulator experience</a><a href="indoor-golf-guide.html">Indoor golf guide</a><a href="competitions-and-games.html">Competitions &amp; games</a><a href="configure.html">3D configurator</a><a href="demo.html">Bradford demo and address</a><a href="project-guide.html">Project guide</a><a href="plan-your-podhouse.html">Project planner</a><a href="venue-planner.html">Venue planner</a><a href="operator-partnerships.html">Operate a venue</a><a href="partnerships.html">Funding and partnerships</a><a href="credentials.html">View credentials</a></nav>
+    </div>
+    <div class="frame company-footer"><p>Pro Facilities Ltd trading as Pro Golf Pod · Company No. 07496043</p></div>
+  </footer>
+</body>
+</html>

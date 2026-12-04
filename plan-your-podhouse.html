@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta name="robots" content="noindex,nofollow">
+  <style>.preview-notice{margin:0;padding:.5rem 1rem;background:#cbf75a;color:#152119;text-align:center;font:700 .86rem/1.35 system-ui,sans-serif}</style><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Plan Your Golf Simulator Project | Golf Simulator Project Planner</title>
+  <meta name="description" content="Plan a Pro Golf Pod simulator project. Compare standard and bespoke outdoor pods, check your site footprint or outline an indoor multi-bay venue.">
+  <meta name="theme-color" content="#131815">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="podhouse.css"><link rel="stylesheet" href="cinema.css"><link rel="stylesheet" href="planner.css">
+  <link rel="canonical" href="https://john-hardman.github.io/pro-golf-pod-demo/plan-your-podhouse.html">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="Pro Golf Pod"><meta property="og:url" content="https://john-hardman.github.io/pro-golf-pod-demo/plan-your-podhouse.html"><meta property="og:title" content="Plan your project"><meta property="og:description" content="Plan a Pro Golf Pod simulator project. Compare standard and bespoke outdoor pods, check your site footprint or outline an indoor multi-bay venue."><meta property="og:image" content="https://john-hardman.github.io/pro-golf-pod-demo/pod-renders/pod-xl.webp"><meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://john-hardman.github.io/pro-golf-pod-demo/plan-your-podhouse.html#page","url":"https://john-hardman.github.io/pro-golf-pod-demo/plan-your-podhouse.html","name":"Plan your project","description":"Plan a Pro Golf Pod simulator project. Compare standard and bespoke outdoor pods, check your site footprint or outline an indoor multi-bay venue.","isPartOf":{"@id":"https://john-hardman.github.io/pro-golf-pod-demo/#website"},"inLanguage":"en-GB"}]}</script>
+  <script type="module" src="site.js"></script><script type="module" src="planner.js"></script>
+</head>
+<body class="planner-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="preview-notice">Website demonstration · Use sample details when trying the forms.</p>
+  <header class="top"><div class="frame nav">
+    <a class="wordmark" href="index.html" aria-label="Pro Golf Pod home"><img src="pro-golf-pod-logo.webp" alt="Pro Golf Pod. Book. Play. Improve." width="1200" height="219"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
+    <nav id="main-nav" aria-label="Main navigation"><a href="outdoor-pods.html">Outdoor pods</a><a href="multi-sim.html">Indoor multi-sim</a><a href="venues.html">Venues</a><a href="engineering.html">Engineering</a><a href="home-golf.html">Home Golf</a><a href="competitions-and-games.html">Competitions</a><a href="demo.html">Demo</a></nav>
+    <a class="btn navbtn" href="plan-your-podhouse.html" aria-label="Plan your project"><span class="navbtn-full">Plan your project</span><span class="navbtn-short" aria-hidden="true">Plan</span></a>
+  </div></header>
+  <main id="main">
+    <div class="planner-intro"><div class="frame"><h1>Plan your project.</h1><p>Choose a format, check your space and turn the result into a project brief.</p></div></div>
+    <noscript><p class="frame">The planner needs JavaScript. You can also use the <a href="project-guide.html">project guide</a> to prepare a brief.</p></noscript>
+    <div class="frame planner-workspace" id="planner-workspace" hidden>
+      <div class="planner-editor">
+        <nav aria-label="Project planning steps" class="planner-steps">
+          <button type="button" data-step-button="format" aria-current="step">1. Format</button>
+          <button type="button" data-step-button="site">2. Site</button>
+          <button type="button" data-step-button="brief">3. Brief</button>
+        </nav>
+        <form id="planner-form">
+          <section class="planner-form-panel" data-step="format" aria-labelledby="planner-heading-format">
+            <h2 tabindex="-1" id="planner-heading-format">Choose your format.</h2>
+            <fieldset class="planner-option-group"><legend>Project type</legend><div class="planner-choices">
+              <label><input type="radio" name="format" value="outdoor" checked>Outdoor pod</label>
+              <label><input type="radio" name="format" value="indoor">Indoor multi-sim</label>
+            </div></fieldset>
+            <fieldset class="planner-option-group" id="planner-model-options"><legend>Outdoor model</legend><div class="planner-choices planner-models">
+              <label><input type="radio" name="model" value="X" checked>X</label>
+              <label><input type="radio" name="model" value="XL">XL</label>
+              <label><input type="radio" name="model" value="XXL">XXL</label>
+              <label><input type="radio" name="model" value="Bespoke size">Bespoke</label>
+            </div></fieldset>
+            <div id="planner-bay-options" hidden><label for="planner-bays">Number of indoor bays</label><input id="planner-bays" name="bays" type="number" inputmode="numeric" min="1" max="100" step="1" value="4"></div>
+            <label for="planner-venue">Venue type <small>(optional)</small></label>
+            <select id="planner-venue" name="venue"><option value="">Choose a venue type</option><option value="golf">Golf club or driving range</option><option value="padel">Padel club or sports venue</option><option value="retail">Retail park or destination</option><option value="hotel">Hotel or resort</option><option value="leisure">Leisure or entertainment venue</option><option value="estate">Workplace or campus</option></select>
+          </section>
+          <section class="planner-form-panel" data-step="site" aria-labelledby="planner-heading-site" hidden>
+            <h2 tabindex="-1" id="planner-heading-site">Check the space.</h2>
+            <p>Use rough measurements for an initial check. Add height if there’s a ceiling or an overhead restriction.</p>
+            <div class="planner-measurements">
+              <div><label for="planner-length">Length (m)</label><input id="planner-length" name="length" type="number" min=".1" max="250" step=".01" inputmode="decimal"></div>
+              <div><label for="planner-width">Width (m)</label><input id="planner-width" name="width" type="number" min=".1" max="250" step=".01" inputmode="decimal"></div>
+              <div><label for="planner-height">Height (m)</label><input id="planner-height" name="height" type="number" min=".1" max="250" step=".01" inputmode="decimal"></div>
+            </div>
+            <label for="planner-power">Site power</label><select id="planner-power" name="power"><option value="">To be checked</option><option>Existing supply to review</option><option>New connection to plan</option></select>
+            <fieldset class="planner-option-group"><legend>Intended use <small>(select any)</small></legend><div class="planner-choices planner-use">
+              <label><input type="checkbox" name="use" value="Coaching and fitting">Coaching and fitting</label>
+              <label><input type="checkbox" name="use" value="Pay-to-play bookings">Pay-to-play bookings</label>
+              <label><input type="checkbox" name="use" value="Members’ practice">Members’ practice</label>
+              <label><input type="checkbox" name="use" value="Groups and leagues">Groups and leagues</label>
+            </div></fieldset>
+          </section>
+          <section class="planner-form-panel" data-step="brief" aria-labelledby="planner-heading-brief" hidden>
+            <h2 tabindex="-1" id="planner-heading-brief">Your project brief.</h2>
+            <dl class="planner-summary" id="planner-summary"></dl>
+            <div class="planner-brief-actions"><a class="btn" data-planner-review href="index.html#brief">Continue to site review</a><button type="button" class="btn planner-light-button" data-download-plan>Download brief</button></div>
+            <p class="planner-note"><a class="textlink" data-planner-checklist href="venue-checklist.html">Fill in the venue checklist and attach photos</a></p>
+            <p class="planner-note">The site review carries these choices into the enquiry. You can add the postcode and attach plans or photos in your email app.</p>
+          </section>
+          <div class="planner-next"><button type="button" class="planner-back" data-step-back hidden>Back</button><button type="submit" class="btn" data-step-next>Continue to site</button></div>
+        </form>
+        <div class="planner-save"><button type="button" data-save-plan>Save on this device</button><button type="button" data-clear-plan hidden>Clear saved draft</button><p role="status" id="planner-status"></p></div>
+      </div>
+      <aside class="planner-preview" aria-label="Project preview">
+        <div class="planner-preview-heading"><div><p class="eyebrow">Your layout</p><h2 data-preview-model>Outdoor pod X</h2></div><p data-preview-spec>6.0 × 3.6 m</p></div>
+        <figure><img src="pod-renders/pod-x-exterior.webp" width="1060" height="740" alt="X pod exterior concept" data-preview-image><figcaption data-preview-caption>Standard X exterior · Design concept</figcaption></figure>
+        <div class="planner-preview-bottom"><h3>Space check</h3><p data-preview-fit role="status">Add length and width to see which standard shells fit on paper.</p><p>Shell fit is an initial check. Confirm the swing, equipment, customer access and delivery route in the site review.</p><a class="textlink" data-preview-link href="outdoor-pods.html#pod-layouts">Explore pod cutaways and floor plans</a></div>
+      </aside>
+    </div>
+  </main>
+
+    <section class="site-credentials" id="accreditations" aria-labelledby="site-credentials-title">
+      <div class="frame">
+        <div class="credentials-heading"><h2 id="site-credentials-title">Certifications and accreditations</h2><a class="textlink" href="credentials.html">View credentials</a></div>
+        <ul>
+          <li><img src="credentials/iso-9001.png" alt="ISO 9001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/iso-14001.png" alt="ISO 14001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/iso-27001.png" alt="ISO 27001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/iso-45001.png" alt="ISO 45001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/safecontractor.png" alt="SafeContractor approval" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/vantify.png" alt="Vantify accreditation" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/bsi.jpg" alt="BSI membership" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+    </section>
+<footer>
+    <div class="frame foot-main">
+      <div><a class="wordmark" href="index.html" aria-label="Pro Golf Pod home"><img src="pro-golf-pod-logo.webp" alt="Pro Golf Pod. Book. Play. Improve." width="1200" height="219"></a></div>
+      <nav class="foot-links" aria-label="Footer navigation"><a href="outdoor-pods.html">Outdoor pods</a><a href="bespoke-golf-simulator-pods.html">Bespoke sizes</a><a href="specifications.html">Specifications</a><a href="multi-sim.html">Indoor multi-sim</a><a href="venues.html">Venues</a><a href="engineering.html">Engineering</a><a href="home-golf.html">Home Golf</a><a href="simulator-experience.html">Simulator experience</a><a href="indoor-golf-guide.html">Indoor golf guide</a><a href="competitions-and-games.html">Competitions &amp; games</a><a href="configure.html">3D configurator</a><a href="demo.html">Bradford demo and address</a><a href="project-guide.html">Project guide</a><a href="plan-your-podhouse.html">Project planner</a><a href="venue-planner.html">Venue planner</a><a href="operator-partnerships.html">Operate a venue</a><a href="partnerships.html">Funding and partnerships</a><a href="credentials.html">View credentials</a></nav>
+    </div>
+    <div class="frame company-footer"><p>Pro Facilities Ltd trading as Pro Golf Pod · Company No. 07496043</p></div>
+  </footer>
+</body></html>

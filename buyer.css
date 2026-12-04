@@ -1,0 +1,81 @@
+.spec-masthead { background: #17241c; }
+.spec-hero {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: center;
+  padding-block: clamp(2rem, 5.8vw, 6rem);
+}
+.spec-hero h1 { font-size: clamp(2.55rem, 5.2vw, 5.75rem); line-height: 1; }
+.spec-hero p:not(.eyebrow) { max-width: 30rem; color: var(--muted); font-size: 1.13rem; }
+.spec-hero figure img { height: auto; border-radius: 4px; }
+.spec-page .section h2 { font-size: clamp(2.4rem, 4.9vw, 4.9rem); line-height: 1; }
+.spec-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.8rem, 2vw, 1.7rem);
+}
+.spec-cards article { background: #e7ecdf; border-top: 3px solid #436140; padding: clamp(1.15rem, 2.3vw, 2rem); }
+.spec-cards h3 { font-size: clamp(1.5rem, 2.55vw, 2.2rem); line-height: 1.1; margin-bottom: .85rem; }
+.spec-cards ul { display: grid; gap: .65rem; padding-left: 1.15rem; margin-bottom: 0; }
+.spec-note { margin-top: 1.3rem; max-width: 75ch; }
+.spec-models { background: #1c2b22; }
+.spec-models .spec-note { color: var(--muted); }
+.spec-table { border-collapse: collapse; width: 100%; text-align: left; table-layout: fixed; }
+.spec-table :is(th, td) { padding: .85rem .8rem; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.spec-table th:first-child { width: 25%; }
+.spec-table thead { background: #2c4131; }
+.spec-table a { text-decoration: underline; color: var(--lime); text-underline-offset: .2em; }
+.spec-evidence { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1rem, 5vw, 4rem); }
+.spec-evidence > div { border-block-start: 1px solid var(--paper-rule); padding-block: 1rem; }
+.spec-evidence dt { font-size: 1.22rem; font-weight: 750; margin-bottom: .3rem; }
+.spec-evidence dd { margin: 0; color: #465046; }
+.enquiry-contact, .inbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem 1rem;
+}
+.enquiry-project-fields { border: 0; margin: 0; min-width: 0; padding: 0; }
+.enquiry-project-fields label { display: block; }
+.enquiry-upload {
+  margin-block: .55rem;
+  padding: .95rem 1rem;
+  border: 1px dashed #8ba38c;
+  border-radius: 4px;
+}
+.enquiry-upload input { margin: .4rem 0; padding: .45rem; }
+.enquiry-upload p { color: var(--muted); }
+.enquiry-upload ul { margin: .3rem 0 0; padding-inline-start: 1.25rem; overflow-wrap: anywhere; }
+.enquiry-upload ul:empty { display: none; }
+.inbox-grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 1rem clamp(1rem, 4vw, 3rem); }
+.enquiry-inbox h1 { font-size: clamp(2.5rem, 6vw, 5.5rem); }
+.inbox-grid h2 { font-size: clamp(1.65rem, 3vw, 2.5rem); overflow-wrap: anywhere; }
+.inbox-grid h3 { font-size: 1.25rem; }
+.inbox-grid > div { min-width: 0; }
+.inbox-grid ul { padding-left: 1.15rem; overflow-wrap: anywhere; }
+#enquiry-list { padding: 0; margin-block: 0 1rem; list-style: none; }
+#enquiry-list li, #enquiry-record dl > div { padding-block: .65rem; border-bottom: 1px solid var(--paper-rule); }
+.inbox-open { border: 0; background: transparent; padding: 0; margin: 0; text-align: left; }
+#enquiry-record dt { font-weight: 750; }
+#enquiry-record dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+#enquiry-record li a { color: var(--lime-ink); text-decoration: underline; }
+.calculator-peak { border-block: 1px solid var(--rule); margin-block: .5rem; padding-block: .65rem; }
+.calculator-peak summary { cursor: pointer; font-weight: 750; color: var(--lime); }
+.calculator-peak .calc-help { margin-block: .55rem; }
+.scenario-summary { margin-top: 2.15rem; }
+.scenario-summary h3 { font-size: clamp(1.65rem, 3vw, 2.45rem); margin-bottom: .75rem; }
+.scenario-summary p { color: var(--muted); }
+.scenario-overflow { overflow-x: auto; margin-top: 1rem; }
+.scenario-table { width: 100%; min-width: 540px; border-collapse: collapse; }
+.scenario-table :is(th,td) { padding: .7rem .75rem; border-bottom: 1px solid var(--rule); text-align: right; }
+.scenario-table :is(th,td):first-child { text-align: left; }
+.scenario-table thead { background: #2c4131; }
+.scenario-table tbody tr:nth-child(2) { background: #243528; }
+#venue-report-status { min-height: 1.55em; margin-top: .55rem; }
+@media (max-width: 760px) {
+  .spec-hero, .spec-cards, .spec-evidence, .inbox-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 420px) {
+  .spec-table :is(th, td) { padding-inline: .32rem; font-size: .89rem; }
+  .enquiry-contact { grid-template-columns: minmax(0, 1fr); }
+}

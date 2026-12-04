@@ -1,0 +1,20 @@
+{
+  "id": "/pro-golf-pod",
+  "name": "Pro Golf Pod",
+  "short_name": "Pro Golf Pod",
+  "description": "Explore simulator pods, plan your setup and request a visit to the Bradford demo.",
+  "start_url": "./demo.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#131815",
+  "theme_color": "#131815",
+  "icons": [
+    {"src": "pod-app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "pod-app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Configure a pod", "url": "./configure.html"},
+    {"name": "Bradford demo", "url": "./demo.html#book"},
+    {"name": "Competitions", "url": "./competitions-and-games.html"}
+  ]
+}

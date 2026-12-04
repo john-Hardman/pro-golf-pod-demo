@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta name="robots" content="noindex,nofollow">
+  <style>.preview-notice{margin:0;padding:.5rem 1rem;background:#cbf75a;color:#152119;text-align:center;font:700 .86rem/1.35 system-ui,sans-serif}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131815">
+  <title>Try the Golf Simulator Demo Pod in Bradford | Pro Golf Pod</title>
+  <meta name="description" content="Request a visit to the Pro Golf Pod demo simulator at the Pro Facilities office in Low Moor, Bradford. Try the simulator and discuss the right setup for your site.">
+  <link rel="canonical" href="https://john-hardman.github.io/pro-golf-pod-demo/demo.html">
+  <meta property="og:title" content="Try the Bradford Golf Simulator Demo | Pro Golf Pod">
+  <meta property="og:description" content="Try the demo simulator and discuss your golf pod project at our Bradford office.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="podhouse.css"><link rel="stylesheet" href="cinema.css"><link rel="stylesheet" href="demo.css">
+  <script type="module" src="site.js"></script><script type="module" src="demo.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="preview-notice">Website demonstration · Use sample details when trying the forms.</p>
+  <header class="top"><div class="frame nav">
+    <a class="wordmark" href="index.html" aria-label="Pro Golf Pod home"><img src="pro-golf-pod-logo.webp" alt="Pro Golf Pod. Book. Play. Improve." width="1200" height="219"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
+    <nav id="main-nav" aria-label="Main navigation"><a href="outdoor-pods.html">Outdoor pods</a><a href="multi-sim.html">Indoor multi-sim</a><a href="venues.html">Venues</a><a href="engineering.html">Engineering</a><a href="home-golf.html">Home Golf</a><a href="competitions-and-games.html">Competitions</a><a href="demo.html" aria-current="page">Demo</a></nav>
+    <a class="btn navbtn" href="plan-your-podhouse.html" aria-label="Plan your project"><span class="navbtn-full">Plan your project</span><span class="navbtn-short" aria-hidden="true">Plan</span></a>
+  </div></header>
+  <main id="main">
+    <section class="visit-hero">
+      <div class="frame section visit-grid">
+        <div>
+          <p class="eyebrow">Low Moor, Bradford</p>
+          <h1>Try the demo pod.</h1>
+          <p>Come to our Bradford office to test a Pro Golf Pod simulator. Hit a few shots, explore how an indoor session feels and discuss the setup you want for your home or venue.</p>
+          <div class="actions"><a class="btn" href="#book">Request a demo visit</a><a class="textlink" href="configure.html">Explore the pods in 3D</a><a class="textlink" href="pod-booking.html">Online booking and QR access</a></div>
+        </div>
+        <div class="visit-address" aria-labelledby="visit-title">
+          <h2 id="visit-title">Where to find us</h2>
+          <address>Pro Golf Pod at Pro Facilities<br>Unit 1, South Bradford Trading Estate<br>Brighouse Road, Low Moor<br>Bradford, BD12 0QA</address>
+          <p>Visits are by appointment. The form below demonstrates how to request a visit.</p>
+          <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=Unit%201%20South%20Bradford%20Trading%20Estate%2C%20Brighouse%20Road%2C%20Low%20Moor%2C%20Bradford%20BD12%200QA">Get directions</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="paper" id="book">
+      <div class="frame section visit-grid">
+        <div><h2>Request a visit.</h2><p>Tell us when you’d like to come and how many people will be joining. Use sample details to try the request process.</p></div>
+        <form action="index.html#brief" method="get" id="demo-preferences">
+          <input type="hidden" name="topic" value="demo">
+          <div><label for="demo-date">Preferred date <small>(optional)</small></label><input id="demo-date" name="demoDate" type="date"></div>
+          <div><label for="demo-time">Preferred time</label><select id="demo-time" name="demoTime"><option value="">Flexible</option><option value="morning">Morning</option><option value="afternoon">Afternoon</option></select></div>
+          <div><label for="demo-guests">Number of visitors</label><input id="demo-guests" name="demoGuests" type="number" min="1" max="30" step="1" value="1" required></div>
+          <button type="submit" class="btn">Continue to the visit request</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="demo-walkthrough" id="walkthrough">
+      <div class="frame section">
+        <div class="section-head"><h2>Take a look inside.</h2><p>Explore the design before you visit. These images illustrate the pod, its fit-out and the places you can use it.</p></div>
+        <div class="walkthrough-grid">
+          <div>
+            <div class="walkthrough-tabs" role="group" aria-label="Pod walkthrough" hidden>
+              <button class="btn outline" type="button" data-demo-step="shell" aria-pressed="true">Shell</button>
+              <button class="btn outline" type="button" data-demo-step="bay" aria-pressed="false">Simulator bay</button>
+              <button class="btn outline" type="button" data-demo-step="site" aria-pressed="false">On site</button>
+            </div>
+            <article data-demo-panel="shell"><h3>Steel shell and glazed entrance</h3><p>Look at the chassis, cladding and entrance. The site review checks supports, access, power and the delivery route before the layout is finalised.</p></article>
+            <article data-demo-panel="bay"><h3>Where you play</h3><p>The fitted bay combines the impact screen, hitting surface and launch monitor. At a demo you can try a few shots and talk through the space your setup will need.</p></article>
+            <article data-demo-panel="site"><h3>Give the pod a place to trade</h3><p>Consider the route from arrival to the bay, along with signage, opening hours and the way players book. A site can start with one pod or be planned for more.</p></article>
+            <a class="textlink" href="specifications.html">See what’s included</a>
+          </div>
+          <figure><img id="demo-walkthrough-image" src="pod-renders/pod-xl-exterior.webp" alt="Exterior design concept of an XL golf pod" width="1060" height="740" loading="lazy"><figcaption id="demo-walkthrough-label">XL exterior design concept</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="paper" id="product-guide"><div class="frame section visit-grid">
+      <div><h2>Ask the pod guide.</h2><p>Ask about sizes, fit-out, engineering, funding or the Bradford demo. Enter both available dimensions in metres if you want to see which shells fit on paper.</p></div>
+      <div class="guide-box">
+        <form id="pod-guide-form"><label for="pod-question">Your question</label><input id="pod-question" maxlength="220" placeholder="Will a pod fit in 7 × 4 m?" required><button class="btn" type="submit">Ask the guide</button></form>
+        <div class="guide-prompts" aria-label="Example questions"><button type="button" data-guide-question="Will a pod fit in 7 × 4 m?">7 × 4 m fit check</button><button type="button" data-guide-question="What is included?">What’s included?</button><button type="button" data-guide-question="Where can I try a demo?">Where can I try it?</button></div>
+        <p id="pod-guide-capability" class="fine"></p>
+        <div id="pod-guide-answer" aria-live="polite"></div>
+      </div>
+    </div></section>
+
+    <section class="app-shortcut"><div class="frame section visit-grid">
+      <div><h2>Keep Pro Golf Pod handy.</h2><p>Add the site to your home screen for quick access to the demo, saved configuration and competitions.</p></div>
+      <div><button id="install-pod-app" class="btn" type="button" hidden>Install Pro Golf Pod</button><p id="app-install-help">On iPhone, open the Share menu and choose Add to Home Screen. On supported desktop and Android browsers, look for the install option in the browser menu.</p></div>
+    </div></section>
+  </main>
+  <section class="site-credentials" id="accreditations" aria-labelledby="site-credentials-title">
+      <div class="frame">
+        <div class="credentials-heading"><h2 id="site-credentials-title">Certifications and accreditations</h2><a class="textlink" href="credentials.html">View credentials</a></div>
+        <ul>
+          <li><img src="credentials/iso-9001.png" alt="ISO 9001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/iso-14001.png" alt="ISO 14001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/iso-27001.png" alt="ISO 27001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/iso-45001.png" alt="ISO 45001" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/safecontractor.png" alt="SafeContractor approval" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/vantify.png" alt="Vantify accreditation" loading="lazy" decoding="async"></li>
+          <li><img src="credentials/bsi.jpg" alt="BSI membership" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+    </section>
+<footer>
+    <div class="frame foot-main">
+      <div><a class="wordmark" href="index.html" aria-label="Pro Golf Pod home"><img src="pro-golf-pod-logo.webp" alt="Pro Golf Pod. Book. Play. Improve." width="1200" height="219"></a></div>
+      <nav class="foot-links" aria-label="Footer navigation"><a href="outdoor-pods.html">Outdoor pods</a><a href="bespoke-golf-simulator-pods.html">Bespoke sizes</a><a href="specifications.html">Specifications</a><a href="multi-sim.html">Indoor multi-sim</a><a href="venues.html">Venues</a><a href="engineering.html">Engineering</a><a href="home-golf.html">Home Golf</a><a href="simulator-experience.html">Simulator experience</a><a href="indoor-golf-guide.html">Indoor golf guide</a><a href="competitions-and-games.html">Competitions &amp; games</a><a href="configure.html">3D configurator</a><a href="demo.html">Bradford demo and address</a><a href="project-guide.html">Project guide</a><a href="plan-your-podhouse.html">Project planner</a><a href="venue-planner.html">Venue planner</a><a href="operator-partnerships.html">Operate a venue</a><a href="partnerships.html">Funding and partnerships</a><a href="credentials.html">View credentials</a></nav>
+    </div>
+    <div class="frame company-footer"><p>Pro Facilities Ltd trading as Pro Golf Pod · Company No. 07496043</p></div>
+  </footer>
+</body>
+</html>
