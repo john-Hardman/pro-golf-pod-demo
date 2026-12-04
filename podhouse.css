@@ -632,3 +632,34 @@ select { appearance: none; padding-right: 2.3rem; background-image: url("data:im
 @media (max-width: 740px) {
   .brochure-feature { grid-template-columns: minmax(0,1fr); }
 }
+
+.project-guides-section { background: #e9eee3; }
+.project-guide-cards {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: clamp(1rem,3vw,2.5rem);
+}
+.project-guide-cards article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #f7f8f1;
+  border: 1px solid #c4d0bf;
+}
+.project-guide-cards figure { margin: 0; }
+.project-guide-cards img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.project-guide-cards .project-guide-indoor-image { object-position: 50% 57%; }
+.project-guide-cards figcaption { padding: .7rem clamp(1rem,2.5vw,1.75rem) 0; font-size: .875rem; color: #49604d; }
+.project-guide-copy { padding: 1rem clamp(1rem,2.5vw,1.75rem) 1.5rem; flex: 1; display: flex; flex-direction: column; }
+.project-guide-copy p { margin-block: .7rem 1rem; }
+.project-guide-copy .actions { margin-top: auto; align-items: center; }
+
+@media (max-width: 740px) {
+  .project-guide-cards { grid-template-columns: minmax(0,1fr); }
+}
